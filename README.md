@@ -1,6 +1,6 @@
 # MQTT-lab
 
-Installera Mosquitto från Eclipse
+Installera Mosquitto från [Eclipse](https://mosquitto.org/download/ "Mosquitto download")
 
 Kör därefter följande kommandon från en terminal.
 
